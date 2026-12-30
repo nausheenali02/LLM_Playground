@@ -49,7 +49,7 @@ LLM_Playground/
 ### 1. Clone the repository
 
 ```bash
-git clone [YOUR_GITHUB_REPOSITORY_URL]
+git clone https://github.com/nausheenali02/LLM_Playground
 cd LLM_Playground
 ```
 
